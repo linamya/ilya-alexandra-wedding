@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Wedding Day — Илья и Александра</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Charis+Charis+SIL:ital,wght@0,400;1,600&family=Great+Vibes&family=Playfair+Display:wght@400&display=swap"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wght@400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="mobile-site">
+
+        <!-- ЗАНАВЕС ОТКРЫТИЯ -->
+
+        <div class="curtain-screen" id="curtainScreen">
+
+            <div class="curtain curtain-left">
+                <div class="curtain-folds"></div>
+            </div>
+
+            <div class="curtain curtain-right">
+                <div class="curtain-folds"></div>
+            </div>
+
+            <div class="wax-seal">
+                <img src="seal.png" alt="">
+            </div>
+
+            <div class="curtain-center-line"></div>
+
+            <div class="curtain-hint">
+                <span>НАЖМИТЕ,</span>
+                <span>ЧТОБЫ ОТКРЫТЬ</span>
+            </div>
+
+        </div>
+
+        <!-- МУЗЫКА -->
+
+        <audio id="weddingMusic" src="music.mp3" preload="auto" loop>
+        </audio>
+
+        <!-- БЛОК 1 — ГЛАВНЫЙ ЭКРАН -->
+
+        <section class="hero">
+
+            <img src="1.png" class="hero-image" alt="">
+
+            <div class="hero-date">
+                11.09.2027
+            </div>
+
+            <div class="hero-title">
+
+                <div class="hero-word wedding">
+                    WEDDING
+                </div>
+
+                <div class="hero-word day">
+                    DAY
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ЦВЕТОЧНАЯ ПОЛОСА -->
+
+        <div class="flower-border">
+            <img src="2.png" alt="">
+        </div>
+
+        <!-- БЛОК 2 — ДОРОГИЕ ГОСТИ -->
+
+        <section class="welcome">
+
+            <h2 class="heading reveal">
+                ДОРОГИЕ<br>
+                ГОСТИ!
+            </h2>
+
+            <p class="body-text welcome-text reveal">
+                Мы будем невероятно счастливы видеть вас
+                на главном празднике нашей жизни —
+                нашей свадьбе!
+            </p>
+
+            <p class="signature reveal">
+                С любовью, Илья и <span class="custom-letter">А</span>лександра
+            </p>
+
+            <div class="couple-photo reveal">
+                <img src="3.png" alt="">
+            </div>
+
+            <div class="rotating-flower">
+                <img src="4.png" alt="">
+            </div>
+
+            <div class="date-title">
+
+                <span class="date-left">
+                    11.09
+                </span>
+
+                <span class="date-right">
+                    2027
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- БЛОК 3 — ТАЙМИНГ -->
+
+        <section class="timing">
+
+            <div class="timing-flower">
+                <img src="2.png" alt="">
+            </div>
+
+            <h2 class="heading section-heading reveal">
+                ТАЙМИНГ
+            </h2>
+
+            <div class="timing-photo">
+
+                <img src="5.png" alt="">
+
+                <div class="timing-content">
+
+                    <div class="timing-row">
+
+                        <div class="time">
+                            12:45
+                        </div>
+
+                        <div class="event">
+                            <strong>Регистрация брака</strong>
+                            ЗАГС по Заводскому<br>
+                            району г.Саратова<br>
+                            ул.Кавказская, д.11
+                        </div>
+
+                    </div>
+
+                    <div class="timing-row">
+
+                        <div class="time">
+                            16:00
+                        </div>
+
+                        <div class="event">
+                            <strong>Начало банкета</strong>
+                            Ресторан «Счастье»<br>
+                            ул.Крайняя, д.129/4
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- БЛОК 4 — МЕСТО ПРОВЕДЕНИЯ -->
+
+        <section class="location">
+
+            <div class="location-paper">
+
+                <img src="6.png" class="paper-image" alt="">
+
+                <div class="location-photo">
+
+                    <img src="7.png" alt="">
+
+                    <div class="location-text">
+
+                        <h2 class="heading location-heading reveal">
+                            МЕСТО<br>
+                            ПРОВЕДЕНИЯ
+                        </h2>
+
+                        <div class="venue-name">
+                            Ресторан "Счастье"
+                        </div>
+
+                        <div class="venue-address">
+                            г. Саратов<br>
+                            ул. Крайняя, д. 129/4
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- КНОПКА ЯНДЕКС КАРТ -->
+
+            <div class="map-button-wrap">
+
+                <a href="https://yandex.ru/maps/org/schastye/182761655792/" target="_blank" rel="noopener"
+                    class="map-button">
+
+                    ОТКРЫТЬ КАРТУ
+
+                </a>
+
+            </div>
+
+            <!-- ОБРАТНЫЙ ОТСЧЁТ -->
+
+            <h2 class="soon reveal">
+                СОВСЕМ СКОРО..
+            </h2>
+
+            <div class="countdown-wrap">
+
+                <div class="calendar">
+
+                    <div class="calendar-header">
+                        ДО НАШЕЙ СВАДЬБЫ
+                    </div>
+
+                    <div class="calendar-content">
+
+                        <!-- ДНИ -->
+
+                        <div class="calendar-item">
+
+                            <div class="calendar-sheet" data-unit="days">
+
+                                <div class="calendar-sheet-current">
+                                    <span id="days">00</span>
+                                </div>
+
+                                <div class="calendar-sheet-next">
+                                    <span>00</span>
+                                </div>
+
+                            </div>
+
+                            <div class="calendar-label">
+                                ДНЕЙ
+                            </div>
+
+                        </div>
+
+                        <!-- ЧАСЫ -->
+
+                        <div class="calendar-item">
+
+                            <div class="calendar-sheet" data-unit="hours">
+
+                                <div class="calendar-sheet-current">
+                                    <span id="hours">00</span>
+                                </div>
+
+                                <div class="calendar-sheet-next">
+                                    <span>00</span>
+                                </div>
+
+                            </div>
+
+                            <div class="calendar-label">
+                                ЧАСОВ
+                            </div>
+
+                        </div>
+
+                        <!-- МИНУТЫ -->
+
+                        <div class="calendar-item">
+
+                            <div class="calendar-sheet" data-unit="minutes">
+
+                                <div class="calendar-sheet-current">
+                                    <span id="minutes">00</span>
+                                </div>
+
+                                <div class="calendar-sheet-next">
+                                    <span>00</span>
+                                </div>
+
+                            </div>
+
+                            <div class="calendar-label">
+                                МИНУТ
+                            </div>
+
+                        </div>
+
+                        <!-- СЕКУНДЫ -->
+
+                        <div class="calendar-item">
+
+                            <div class="calendar-sheet" data-unit="seconds">
+
+                                <div class="calendar-sheet-current">
+                                    <span id="seconds">00</span>
+                                </div>
+
+                                <div class="calendar-sheet-next">
+                                    <span>00</span>
+                                </div>
+
+                            </div>
+
+                            <div class="calendar-label">
+                                СЕКУНД
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="countdown-photo">
+                <img src="9.png" alt="">
+            </div>
+
+            <!-- БЛОК 5 — ДРЕСС-КОД -->
+
+            <section class="dress-code">
+
+                <h2 class="heading dress-heading reveal">
+                    ДРЕСС-КОД
+                </h2>
+
+                <img src="8.png" class="dress-photo reveal" alt="">
+
+                <div class="dress-text">
+
+                    <p class="body-text reveal">
+                        Будем рады видеть вас в нарядах,<br>
+                        в которых вы чувствуете<br>
+                        себя комфортно и красиво.
+                    </p>
+
+                    <p class="body-text reveal">
+                        Строгого дресс-кода нет, но<br>
+                        <strong class="dress-important">
+                            просим вас воздержаться<br>
+                            от красного и белого цветов.
+                        </strong>
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- БЛОК 6 — АНКЕТА ГОСТЯ -->
+
+            <section class="guest-form">
+
+                <h2 class="heading reveal">
+                    АНКЕТА<br>
+                    ГОСТЯ
+                </h2>
+
+                <form class="guest-form-fields">
+
+                    <!-- ИМЯ И ФАМИЛИЯ -->
+
+                    <div class="form-group">
+
+                        <label for="guest-name">
+                            Ваше имя и фамилия
+                        </label>
+
+                        <input type="text" id="guest-name" name="guest-name" placeholder="Введите имя и фамилию"
+                            required>
+
+                    </div>
+
+                    <!-- ПРИСУТСТВИЕ -->
+
+                    <div class="form-group">
+
+                        <div class="form-question">
+                            Планируете ли вы присутствовать?
+                        </div>
+
+                        <div class="form-options">
+
+                            <label class="option">
+                                <input type="radio" name="attendance" value="Да" required>
+                                <span>Да, с удовольствием!</span>
+                            </label>
+
+                            <label class="option">
+                                <input type="radio" name="attendance" value="Нет">
+                                <span>Нет, к сожалению, не смогу.</span>
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- НАПИТКИ -->
+
+                    <div class="form-group">
+
+                        <div class="form-question">
+                            Какие напитки вы предпочитаете?
+                        </div>
+
+                        <div class="form-hint">
+                            Можно выбрать несколько вариантов
+                        </div>
+
+                        <div class="form-options">
+
+                            <label class="option">
+                                <input type="checkbox" name="drinks" value="Красное вино">
+                                <span>Красное вино</span>
+                            </label>
+
+                            <label class="option">
+                                <input type="checkbox" name="drinks" value="Белое вино">
+                                <span>Белое вино</span>
+                            </label>
+
+                            <label class="option">
+                                <input type="checkbox" name="drinks" value="Шампанское">
+                                <span>Шампанское</span>
+                            </label>
+
+                            <label class="option">
+                                <input type="checkbox" name="drinks" value="Водка">
+                                <span>Водка</span>
+                            </label>
+
+                            <label class="option">
+                                <input type="checkbox" name="drinks" value="Безалкогольные напитки">
+                                <span>Безалкогольные напитки</span>
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- СОПРОВОЖДАЮЩИЕ ГОСТИ -->
+
+                    <div class="form-group">
+
+                        <label for="guest-companion">
+                            С кем вы планируете прийти?
+                        </label>
+
+                        <input type="text" id="guest-companion" name="companion"
+                            placeholder="Имя и фамилия или «Один/одна»">
+
+                    </div>
+
+                    <!-- КНОПКА ОТПРАВКИ -->
+
+                    <button type="submit" class="map-button form-submit">
+                        ОТПРАВИТЬ
+                    </button>
+
+                    <!-- ОКНО УСПЕШНОЙ ОТПРАВКИ -->
+
+                    <div class="success-modal">
+
+                        <div class="success-modal-content">
+
+                            <button type="button" class="success-close">
+                                ×
+                            </button>
+
+                            <div class="success-title">
+                                Спасибо!
+                            </div>
+
+                            <div class="success-text">
+                                Ваша анкета успешно отправлена
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+        </section>
+        <!-- БЛОК 7 — ГРУППА В MAX -->
+
+        <section class="max-group">
+
+            <h2 class="heading max-heading reveal">
+                ЧАТ ДЛЯ<br>
+                ГОСТЕЙ
+            </h2>
+
+            <div class="max-text">
+
+                <p class="body-text reveal">
+                    Мы создали группу для наших <br>
+                    гостей, где будем делиться важной <br>
+                    информацией, фотографиями <br>
+                    и приятными моментами <br>
+                    нашего праздника.
+                </p>
+
+                <p class="body-text reveal">
+                    Просим присоединиться к группе<br>
+                    только после подтверждения своего<br>
+                    присутствия на свадьбе.
+                </p>
+
+            </div>
+
+            <div class="max-button-wrap reveal">
+
+                <a href="https://max.ru/join/IgSJ48XQhgvBZ2DbYN92hfM2OAkWEzmiluOf3SXL8s0" target="_blank"
+                    rel="noopener noreferrer" class="map-button max-button">
+
+                    ПРИСОЕДИНИТЬСЯ
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- БЛОК 8 — КОНТАКТЫ -->
+
+        <section class="contacts">
+
+            <h2 class="heading contacts-heading reveal">
+                КОНТАКТЫ
+            </h2>
+
+            <p class="body-text contacts-text reveal">
+                Если у вас возникнут вопросы,<br>
+                пожалуйста, свяжитесь с нами.
+            </p>
+
+            <!-- АЛЕКСАНДРА -->
+
+            <div class="contact-name reveal">
+                <span class="custom-letter">А</span>лександра
+            </div>
+
+            <div class="contact-phone reveal">
+                +7 (937) 267-64-50
+            </div>
+
+            <div class="contact-button-wrap reveal">
+                <a href="tel:+79372676450" class="map-button contact-button">
+                    ПОЗВОНИТЬ
+                </a>
+            </div>
+
+            <!-- ИЛЬЯ -->
+
+            <div class="contact-name second-contact reveal">
+                Илья
+            </div>
+
+            <div class="contact-phone reveal">
+                +7 (965) 886-32-16
+            </div>
+
+            <div class="contact-button-wrap reveal">
+                <a href="tel:+79658863216" class="map-button contact-button">
+                    ПОЗВОНИТЬ
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
